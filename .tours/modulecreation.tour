@@ -1,0 +1,12 @@
+{
+  "$schema": "https://aka.ms/codetour-schema",
+  "title": "ModuleCreation",
+  "steps": [
+    {
+      "title": "Overview",
+      "file": "BuildModule.ps1",
+      "line": 1,
+      "description": "The `BuildModule.ps1` script dynamically builds a .psm1 RootModule file as well as updating the manifest by getting the scripts and scanning them via AST...\r\n- Retrieves the version from the latest entry in either `changelog.md` or `Release notes.txt`\r\n- Optionally writes all modules from PSGallery to `PSGallery.csv` if `-UpdatePSGalleryData` is specified\r\n- Creates a `\\Releases\\<ModuleName>\\<Version>` path (by default)\r\n- Retrieves all scripts from `\\Classes`, `\\Functions`, and `\\ScriptCompleters`\r\n- Scans each script for unique `using namespace` statements and adds them\r\n- Adds each file text separated by `$PSEdition` to a separate StringBuilder variable\r\n- Writes the content to `<ModuleName>.psm1` in the created path\r\n- Runs `ExportCompletersList.ps1` using the created psm1 as the input and ArgumentCompleters.csv as the output\r\n- Copies `ArgumentCompleters.csv`, `ModuleManifest.psd1`, and `PSGallery.csv` to the created path\r\n- Updates `ModuleManifest.psd1` with the new version, exported `$PublicFunctionNames`, included file list, and release notes"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 Releases/
 
-# PowerShell Gallery/PSResourceGet/nuget package artifacts
+# PSResourceGet/nuget package artifacts
 _rels/
 package/
 *.nupkg
@@ -14,5 +14,4 @@ package/
 !.vscode/tasks.json
 !.vscode/extensions.json
 !.vscode/launch.json
-!.vscode/PSScriptAnalyzerSettings.psd1
 *.code-workspace

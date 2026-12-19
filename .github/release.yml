@@ -1,0 +1,55 @@
+# .github/release.yml
+
+changelog:
+  exclude:
+    labels:
+      - ignore-for-release
+    authors:
+      - TMA-2
+  categories:
+    - title: Breaking Changes
+      labels:
+        - Semver-Major
+        - breaking-change
+    - title: New Features
+      labels:
+        - Semver-Minor
+        - enhancement
+        - enhancements
+        - feature
+        - feature request
+        - experimental
+    - title: Bug Fixes, Minor Changes
+      labels:
+        - Semver-Patch
+        - bug
+        - fix
+        - critical-bug
+        - critical-issue
+    - title: Deprecated
+      labels:
+        - Semver-Minor
+        - deprecated
+    - title: Removed
+      labels:
+        - Semver-Major
+        - removed
+    - title: Security
+      labels:
+        - Semver-Minor
+        - security
+    - title: Documentation
+      labels:
+        - Semver-Patch
+        - documentation
+    - title: Optimizations
+      labels:
+        - Semver-Patch
+        - optimization
+    - title: Dependencies
+      labels:
+        - Semver-Patch
+        - dependencies
+    - title: Other Changes
+      labels:
+        - "*"
